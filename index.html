@@ -242,7 +242,7 @@ canvas.fx{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-even
 .kfc.cv i{font:400 104px/1.1 'Great Vibes','Parisienne',cursive;font-style:normal;color:#f6dfa6;text-shadow:0 2px 0 #6b430d,0 0 20px rgba(246,223,166,.5)}
 .kfc.cv b{font:800 30px Cinzel,serif;letter-spacing:8px;color:#e9c77e;margin-top:18px}
 .kfc.in2{transform:rotateY(180deg);background:radial-gradient(circle,rgba(184,134,63,.13) 2px,transparent 3px) 0 0/30px 30px,radial-gradient(ellipse at 50% 45%,#fffaf0 55%,#f3e2bd 85%,#dcb97c 100%);box-shadow:inset 0 0 0 4px #c99b4f,inset 0 0 0 14px #fffaf0,inset 0 0 0 16px rgba(184,134,63,.6),0 40px 80px rgba(40,5,20,.45)}
-#kq1{top:60px;left:20px;right:20px;font-size:96px}#kq2{top:175px;left:20px;right:20px;font-size:178px}
+#kq1{top:60px;left:20px;right:20px;font-size:96px}#kq2{top:175px;left:20px;right:20px;font-size:112px;white-space:normal;line-height:1.2}
 #kqd{position:absolute;left:230px;right:230px;top:440px;height:20px;opacity:0;transition:opacity 1s}#kqd.on{opacity:1}
 .kl{position:absolute;left:30px;right:30px;text-align:center;font:600 56px 'Dancing Script','TeX Gyre Chorus',cursive;color:#5a0f2e;opacity:0;transform:translateY(20px);transition:opacity 1.2s,transform 1.2s}
 .kl.on{opacity:1;transform:none}
@@ -265,7 +265,7 @@ canvas.fx{position:absolute;left:0;top:0;width:1080px;height:1920px;pointer-even
 /* full-screen family photo at the very end */
 #fin{position:absolute;inset:0;z-index:25;opacity:0;transition:opacity 2.2s;pointer-events:none;overflow:hidden;background:#1a0510}
 #fin.on{opacity:1}
-#fin img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 45%;transform:scale(1.18);transition:transform 16s cubic-bezier(.2,.6,.3,1)}
+#fin img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;object-position:center center;background:#1a0510;transform:scale(1);transition:transform 16s cubic-bezier(.2,.6,.3,1)}
 #fin.on img{transform:scale(1)}
 #fin:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(26,5,16,.45) 0,transparent 20%,transparent 58%,rgba(26,5,16,.88) 100%)}
 #fin .bd{position:absolute;inset:26px;border:3px solid rgba(246,223,166,.85);border-radius:8px;box-shadow:0 0 30px rgba(246,223,166,.45),inset 0 0 30px rgba(246,223,166,.25);z-index:2}
